@@ -1,0 +1,138 @@
+Project Final
+Due Dec 18 by 11:59pm Points 100 Submitting a file upload
+Self-Driving RC Car and Object Detection with Hailo-8 Codes
+
+Project with MediaPipe with IMX500\
+
+ 
+
+Rubric
+
+- Use hardware (Raspberry Pi, Arduino, drone, robotic arm) to collect data
+
+- +10 score will be awarded for successfully building a self-driving RC car. (Proof of autonomous driving performance and data collection during autonomous driving is needed.)
+
+Rubric
+Team Final Project Paper rubric
+Team Final Project Paper rubric
+Criteria	Ratings	Pts
+This criterion is linked to a Learning OutcomeIs the paper formatted as requested (abstract, introduction, body, conclusion, references with citation format as instructed)?
+5.0 pts
+Excellent
+All five sections are included in the paper correctly formatted as instructed.
+4.0 pts
+Above average
+One of the sections is absent or not clearly stated.
+3.0 pts
+Average
+Two of the sections are absent or not clearly stated.
+2.0 pts
+Below average
+Three of the sections are absent or not clearly stated.
+1.0 pts
+Poor
+Not applicable
+5.0 pts
+This criterion is linked to a Learning OutcomeIdentifying the problem
+20.0 pts
+Exceeds standard
+– The problem is stated with precise, unambiguous wording and clearly describes what needs to be solved. – The root causes of the problem are explained in depth, with at least two well-supported causes. – The scope of the investigation is explicitly and reasonably limited, with a clear rationale for these boundaries. – Constraints are identified in detail, including at least three measurable or testable limitations such as time, budget, resources, or technical boundaries. – The criteria for success are clearly defined using quantifiable or observable indicators that make it possible to evaluate whether the solution works.
+18.0 pts
+Meets standard
+– The problem is clearly defined and includes sufficient background information to understand the context. – At least one or two root causes are presented, and they logically relate to the problem. – The scope is meaningfully limited and described in a way that guides the investigation. – At least two relevant constraints are identified and are realistically considered. – The criteria for success are provided and are understandable, although they may be less detailed or only partially measurable.
+14.0 pts
+Nearly meet standard
+– The problem is mentioned but is described in a vague, incomplete, or somewhat unclear way. – Some context or root causes are included, but the explanation is superficial or lacks depth. – The scope and constraints are present but not clearly defined or not practical enough to guide the investigation. – The criteria for success are presented in abstract or subjective terms that are not easily measurable.
+8.0 pts
+Does not meet standard
+– The problem lacks clarity, is missing essential details, or is difficult to understand. – Little to no context is provided, and root causes are not meaningfully addressed. – The scope is absent or irrelevant, and constraints are either missing or extremely vague, leaving no clear direction for the investigation. – Criteria for success are not included.
+0.0 pts
+No/Little evidence
+– There is no clear problem statement. – The work contains little or no relevant information related to identifying a problem.
+20.0 pts
+This criterion is linked to a Learning OutcomeIs the mathematics correct? ● Are equations and expressions written using standard notation? ● Are variables clearly defined? ● Are formulas explained where appropriate? ● Are computations technically correct?
+20.0 pts
+Excellent
+All answers to the questions are yes.
+17.0 pts
+Above average
+1 to 3 errors in mathematical or conceptual expressions and word usage.
+13.0 pts
+Average
+4 to 6 errors in mathematical or conceptual expressions and word usage.
+8.0 pts
+Below average
+7 to 10 errors in mathematical or conceptual expressions and word usage.
+2.0 pts
+Poor
+Not applicable
+20.0 pts
+This criterion is linked to a Learning OutcomeAre equations, tables, and figures labeled with clear captions? Are citations included where appropriate?
+5.0 pts
+Excellent
+All captions, cited works, both text and visual, are done in the correct format with no errors.
+4.0 pts
+Above average
+Some captions, cited works, both text and visual, are done in the correct format. Inconsistencies evident.
+3.0 pts
+Average
+Few captions, cited works, both text and visual, are done in the correct format.
+2.0 pts
+Below average
+absent
+1.0 pts
+Poor
+Not applicable
+5.0 pts
+This criterion is linked to a Learning OutcomeIs the spelling, punctuation, and grammar, correct?
+5.0 pts
+Excellent
+No errors in punctuation, capitalization and spelling.
+4.0 pts
+Above average
+1 to 5 errors in punctuation, capitalization, and spelling.
+3.0 pts
+Average
+5 to 10 errors in punctuation, capitalization, and spelling.
+2.0 pts
+Below average
+Numerous(more than 10) and distracting errors in punctuation, capitalization, spelling.
+1.0 pts
+Poor
+Not applicable
+5.0 pts
+This criterion is linked to a Learning OutcomeModel or Prototype
+25.0 pts
+Exceeds standard
+Model: The model built based on mathematical theories are proposed. Prototype: 1. It works with no critical flaw, solves the problem, and is built based on mathematical theories. 2. It doesn’t work on-site but has evidence such as video recording proving that the prototype was working. It has no flaw while running, solves the problem, and is built based on mathematical theories.
+23.0 pts
+Meets standard
+Model: The model proposed can be a solution to the problem and is supported by mathematical theories. Prototype: 1. It works on-site but not perfectly (2 fails out of 3 tries). It has no flaw in the design, solves the problem, and is built based on mathematical theories. 2. The design has no flaws, solves the problem, and is built based on mathematical theories. But the prototype doesn’t work properly or has a gap between the design and prototype due to the lack of devices and machines required to make the prototype at school.
+15.0 pts
+Nearly meet standard
+Model: The model proposed can be a solution to the problem, but it lacks mathematical theories. Prototype: 1. It works but has a flaw in the design. It doesn’t solve the problem. It lacks mathematical theories.
+10.0 pts
+Does not meet standard
+Model: The model proposed neither solves the problem nor is justified mathematically Prototype: 1. It doesn’t work. It has a flaw in the design. It doesn’t solve the problem. It lacks mathematical theories
+0.0 pts
+No/Little evidence
+No demonstration of a model and product
+25.0 pts
+This criterion is linked to a Learning OutcomeDetails of Research
+20.0 pts
+Exceeds standard
+Includes all details from research and has clear labels, phrases, or Sentence descriptions.
+18.0 pts
+Meets standard
+Includes most details from research using clearly defined labels or phrases.
+12.0 pts
+Nearly meet standard
+Includes some details from research and has labels or phrases that are not clearly defined.
+5.0 pts
+Does not meet standard
+Includes only a few details from research using unclear labels or phrases.
+0.0 pts
+No/Little evidence
+Not present
+20.0 pts
+Total Points: 100.0
